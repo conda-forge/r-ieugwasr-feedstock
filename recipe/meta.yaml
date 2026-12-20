@@ -3,7 +3,7 @@
 
 package:
   name: r-ieugwasr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e0f64cd14df9363b4a0fd7155ac32bc4c6e93034045d6f419ed26b94dbba52c5
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
